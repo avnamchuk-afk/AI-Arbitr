@@ -6,8 +6,8 @@ This is the deterministic inventory of every path tracked by Git in this
 repository. For semantic navigation and source-of-truth roles, start with
 [`PROJECT-MAP.md`](PROJECT-MAP.md).
 
-- Tracked paths: `156`
-- Path-list SHA-256: `2ba1400260180759fb1709ecb03ba2272821a49f46edcda1c7e80164909c6188`
+- Tracked paths: `158`
+- Path-list SHA-256: `2e02b99d7b3dc4dfbd6131ac771ef385efd90ac0e211ae6871009d057dd69673`
 - Update: `python3 scripts/project_file_catalog.py --write`
 - Verify: `python3 scripts/project_file_catalog.py --check`
 
@@ -136,6 +136,7 @@ temp/PUBLICATION-SOURCES.md
 temp/SAAS-FREE-GENERATION-PROTOCOL-20261030.md
 temp/TERMINOLOGY-SAAS.md
 temp/TERMINOLOGY.md
+temp/experiment-6.md
 temp/module-38-reliability.md
 temp/module-5/experiment-01/FIRST-CONTACT-CHECK-20261106.md
 temp/module-5/experiment-01/FIRST-CONTACT-SCENARIOS.md
@@ -168,4 +169,5 @@ temp/scheme5-stage1/evidence.json
 temp/scheme5-stage1/saas-access-v1-targeted-patch.md
 temp/scheme5-stage1/saas-access-v1.md
 temp/scheme5-stage1/saas-access-v2.md
+temp/term-hierarchy.md
 ```
