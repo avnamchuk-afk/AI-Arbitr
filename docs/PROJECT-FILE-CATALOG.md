@@ -6,8 +6,8 @@ This is the deterministic inventory of every path tracked by Git in this
 repository. For semantic navigation and source-of-truth roles, start with
 [`PROJECT-MAP.md`](PROJECT-MAP.md).
 
-- Tracked paths: `120`
-- Path-list SHA-256: `f59160c08798bd237af80faa4f6dda33fdfab4f3c1ab6c6e1e9787d44ab7cd24`
+- Tracked paths: `156`
+- Path-list SHA-256: `2ba1400260180759fb1709ecb03ba2272821a49f46edcda1c7e80164909c6188`
 - Update: `python3 scripts/project_file_catalog.py --write`
 - Verify: `python3 scripts/project_file_catalog.py --check`
 
@@ -129,7 +129,43 @@ scripts/check_version.py
 scripts/lifecycle_preflight.py
 temp/AI-Arbitr-TZ-scheme-5-block-assembly.md
 temp/AI-Arbitr-evolution-plan.md
+temp/AI-Arbitr-hybrid-orchestration-scheme-5.md
+temp/AI-PROJECT-INSTRUCTIONS.md
 temp/LEGAL-METHODOLOGY-ARCHITECTURE.md
+temp/PUBLICATION-SOURCES.md
+temp/SAAS-FREE-GENERATION-PROTOCOL-20261030.md
 temp/TERMINOLOGY-SAAS.md
 temp/TERMINOLOGY.md
+temp/module-38-reliability.md
+temp/module-5/experiment-01/FIRST-CONTACT-CHECK-20261106.md
+temp/module-5/experiment-01/FIRST-CONTACT-SCENARIOS.md
+temp/module-5/experiment-01/LIVE-FIRST-CONTACT-20261108.md
+temp/module-5/experiment-01/MODES-AND-TEMPLATE-LIBRARY.md
+temp/module-5/experiment-01/README.md
+temp/module-5/experiment-01/USER-COMFORT-AND-NATURAL-JOURNEY.md
+temp/module-5/experiment-01/WORKING-FLOW.md
+temp/module-5/experiment-01/acceptance.json
+temp/module-5/experiment-01/authorial-style-result.json
+temp/module-5/experiment-01/dialogue-recovery.json
+temp/module-5/experiment-01/dialogue-sample.json
+temp/module-5/experiment-01/direct-request-result.json
+temp/module-5/experiment-01/docassemble-subscription-result.json
+temp/module-5/experiment-01/flow-v2-acceptance.json
+temp/module-5/experiment-01/flow-v2-dialogue.json
+temp/module-5/experiment-01/flow-v2-generation.json
+temp/module-5/experiment-01/initial-failure.json
+temp/module-5/experiment-01/instruction-free-result.json
+temp/module-5/experiment-01/mvp-result.json
+temp/module-5/experiment-01/prof-sample.json
+temp/module-5/experiment-01/simple-sample.json
+temp/module-5/experiment-01/specification-result.json
+temp/module-5/experiment-01/stand-result.md
+temp/module-5/experiment-01/template-faq-result.json
+temp/module-5/experiment-01/template-library-result.json
+temp/scheme-5-before-block-assembly-20261114.md
+temp/scheme5-stage1/README.md
+temp/scheme5-stage1/evidence.json
+temp/scheme5-stage1/saas-access-v1-targeted-patch.md
+temp/scheme5-stage1/saas-access-v1.md
+temp/scheme5-stage1/saas-access-v2.md
 ```

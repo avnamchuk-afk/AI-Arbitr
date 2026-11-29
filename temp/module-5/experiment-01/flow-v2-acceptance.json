@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-04T15:15:04.822Z",
+  "id": "9eb8f468-85e7-4c83-9887-dd6da2572734",
+  "checks": [
+    "direct access without code",
+    "free generation then catalogue then review; concrete terms; locked clause and numbering",
+    "initial version survives reload",
+    "question answers without changing contract",
+    "first change request discussed before execution",
+    "confirmed change reviewed, integrated, fixed clause preserved, new immutable version saved",
+    "version selection and exact text download without LLM",
+    "another browser cannot read interview",
+    "no browser JavaScript errors"
+  ],
+  "errors": [],
+  "fresh_generation": {
+    "at": "2026-11-04T15:17:55.653Z",
+    "errors": [],
+    "id": "72db82a4-f83b-478f-b7f3-f5d5557efee2",
+    "source_commit": "0e57feee3ffb0e457cd0b34dc7108ea42261e716",
+    "llm_calls": 3,
+    "sections": 8
+  },
+  "unit_tests": 19,
+  "scope": "Technical model/browser checks, not final owner acceptance or independent legal validation",
+  "retry_note": "Full dialogue used the same draft captured before the missing-role compiler fix; draft was revalidated without regeneration. Separate fresh generation completed on final runtime SHA."
+}

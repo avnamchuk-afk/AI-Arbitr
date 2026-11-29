@@ -1,0 +1,737 @@
+{
+  "artifact_refresh": "V1, V2 and targeted-patch documents and integrity evidence regenerated deterministically with scheme5-assembler-1.2.0 from the versioned catalog and demo parameters; no model call made during this refresh. Original intent-model trace is retained above.",
+  "assembler_version": "scheme5-assembler-1.2.0",
+  "block_review_statuses": [
+    {
+      "block_id": "parties.identity",
+      "content_hash": "e3afe3dd0345d8989ecc1a96600c399b726f5db2400ede519efb5a242ac29f1f",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "terms.definitions",
+      "content_hash": "cdd38f53dc88a295ba16373fc888b217c4f5cdc1ae8972149e393378d31a4c80",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "agreement.scope",
+      "content_hash": "abed3dec1c5515cc1777749216dc98b8af41cbecaf84078da1a3bd84a688f658",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "civil_code_part_2"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "software.access_right",
+      "content_hash": "b98e42430cfffba6c2ad86626de9901f5be8ed5868b9cc0db1ea2d253e651a65",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_4"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.2.0-candidate"
+    },
+    {
+      "block_id": "intellectual_property",
+      "content_hash": "070a193cf00903bb1e3de491ac167743f1a994a164ee5705694297a624199c9b",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_4"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "account.security",
+      "content_hash": "7929e012eccc7fdf77f34751b859a26933e2b720f4bc65addf9e40b756223c03",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "personal_data_law"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "support.level",
+      "content_hash": "14dcccedb2102dbb131eff2c40a864f541b4f42f17e7986ad5284a390f4768d5",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "civil_code_part_2"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "service.suspension",
+      "content_hash": "a01982edc5376b42e66b68df97f63b27bd059b0b3c763fb261a1b5168980f6fd",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "provider.obligations",
+      "content_hash": "78c2bbb443519583ef17dbcca5af353c02b356cf71312e59781c2832ab65cc72",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "civil_code_part_2"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "customer.obligations",
+      "content_hash": "db8f8e3d09b7a6bfde740cc55accac51169f6293f3d468f76d87740ca0d1abaf",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "service.fee",
+      "content_hash": "33fe4492d4f83d6de621f2dff0de53e347e8983b522a65c065112d3c47dfed56",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_2",
+        "civil_code_part_4"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "service.payment",
+      "content_hash": "d8725aa988b8b15c4ae3765a9f959f7e04744ca58cc5440ff989c10d3716d688",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_2"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "customer.data",
+      "content_hash": "19fe7d28386b4a762359f5108559707fa6a99bb62d45c0ef0e4e96825c3d37bb",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "personal_data_law"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "confidentiality",
+      "content_hash": "3b29cedf7fac1f8e80e66879effe44debae0789a4f09db01ffdccf8fea27ddc9",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "liability",
+      "content_hash": "98565db7f6b73946fd3b5d28be4300bbc4afda0ece9bfa29e55df125a01f5019",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "civil_code_part_2"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "force_majeure",
+      "content_hash": "42382ff0ade87e3479835d401dfc62502240fa97f9b513e1c604bed484ae6c6e",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "dispute_resolution",
+      "content_hash": "8f4f23c2875055f91e08de3614de1eb012e4a6f3097f60e95bd696c955043d5b",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "agreement.term",
+      "content_hash": "e881b90b3e827d3b508033d246dee96d68d8ddb230fc77690bf58860048c4926",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "civil_code_part_2"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "termination",
+      "content_hash": "42b4715e33dc9ef668df5eb351f37459b29a7a833897b58e428264c9635af01d",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1",
+        "civil_code_part_2",
+        "civil_code_part_4"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "final.provisions",
+      "content_hash": "217e56ded4d9ed9c642182beebba4eb1294742c8cc9f5b233a7f24e8c70f1924",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.0.0-candidate"
+    },
+    {
+      "block_id": "parties.details_and_signatures",
+      "content_hash": "1ca16e179ec12126c726e23b1af6a3a9f9128afd34d745eb1768e85b26439781",
+      "independent_legal_review": "pending",
+      "legal_source_ids": [
+        "civil_code_part_1"
+      ],
+      "owner_review": "pending",
+      "programmatic_review": "pass for schema/dependencies/source locators",
+      "version": "1.1.0-candidate"
+    }
+  ],
+  "composition": {
+    "block_count": 21,
+    "block_ids": [
+      "parties.identity",
+      "terms.definitions",
+      "agreement.scope",
+      "software.access_right",
+      "intellectual_property",
+      "account.security",
+      "support.level",
+      "service.suspension",
+      "provider.obligations",
+      "customer.obligations",
+      "service.fee",
+      "service.payment",
+      "customer.data",
+      "confidentiality",
+      "liability",
+      "force_majeure",
+      "dispute_resolution",
+      "agreement.term",
+      "termination",
+      "final.provisions",
+      "parties.details_and_signatures"
+    ],
+    "id": "ru.saas_access.b2b.standard",
+    "sections": [
+      {
+        "blocks": [
+          "terms.definitions"
+        ],
+        "number": 1,
+        "title": "Термины и определения"
+      },
+      {
+        "blocks": [
+          "agreement.scope",
+          "software.access_right",
+          "intellectual_property"
+        ],
+        "number": 2,
+        "title": "Предмет договора"
+      },
+      {
+        "blocks": [
+          "account.security",
+          "support.level",
+          "service.suspension"
+        ],
+        "number": 3,
+        "title": "Порядок предоставления доступа и оказания услуг"
+      },
+      {
+        "blocks": [
+          "provider.obligations",
+          "customer.obligations"
+        ],
+        "number": 4,
+        "title": "Права и обязанности сторон"
+      },
+      {
+        "blocks": [
+          "service.fee",
+          "service.payment"
+        ],
+        "number": 5,
+        "title": "Стоимость услуг и порядок расчётов"
+      },
+      {
+        "blocks": [
+          "customer.data",
+          "confidentiality"
+        ],
+        "number": 6,
+        "title": "Данные Заказчика и конфиденциальность"
+      },
+      {
+        "blocks": [
+          "liability"
+        ],
+        "number": 7,
+        "title": "Ответственность сторон"
+      },
+      {
+        "blocks": [
+          "force_majeure"
+        ],
+        "number": 8,
+        "title": "Обстоятельства непреодолимой силы"
+      },
+      {
+        "blocks": [
+          "dispute_resolution"
+        ],
+        "number": 9,
+        "title": "Порядок разрешения споров"
+      },
+      {
+        "blocks": [
+          "agreement.term",
+          "termination"
+        ],
+        "number": 10,
+        "title": "Срок действия, изменение и расторжение договора"
+      },
+      {
+        "blocks": [
+          "final.provisions"
+        ],
+        "number": 11,
+        "title": "Заключительные положения"
+      },
+      {
+        "blocks": [
+          "parties.details_and_signatures"
+        ],
+        "number": 12,
+        "title": "Реквизиты и подписи сторон"
+      }
+    ],
+    "version": "1.1.0-candidate"
+  },
+  "document_headers": {
+    "V1": {
+      "date": "2026-11-13",
+      "date_provenance": "demo_default",
+      "place": "г. Москва"
+    },
+    "V1-P1": {
+      "date": "2026-11-13",
+      "place": "г. Москва"
+    },
+    "V2": {
+      "date": "2026-11-13",
+      "date_provenance": "demo_default",
+      "place": "г. Санкт-Петербург"
+    }
+  },
+  "intent": {
+    "category": "saas_access",
+    "facts": [
+      {
+        "evidence": "Доступ для 10 сотрудников",
+        "name": "количество сотрудников",
+        "value": "10"
+      },
+      {
+        "evidence": "плата 15 000 рублей в месяц",
+        "name": "стоимость",
+        "value": "15 000 рублей в месяц"
+      }
+    ],
+    "profile_evidence": "между двумя компаниями",
+    "relationship_profile": "b2b"
+  },
+  "legal_content": "candidate only; independent legal review and owner approval are pending",
+  "library_review": {
+    "block_count": 21,
+    "control": "candidate-library-structure-and-source-coverage-v1",
+    "findings": [],
+    "owner_review": "pending",
+    "scope": "structure, dependency closure and presence of source locators; legal substance is not adjudicated",
+    "status": "PASS"
+  },
+  "model": {
+    "actual_model_id": "yandexgpt-lite",
+    "effective_system_instruction": "Твоя единственная задача — классифицировать запрос и извлечь только явно сказанные факты.\nНе составляй договор, не выбирай условия, не делай правовых выводов и не восполняй неизвестные сведения.\nКаждый факт привяжи к дословной короткой цитате из запроса. Допустимые категории:\nsaas_access, software_development, mixed_saas, other, unclear.\nЕсли запрос содержит доступ к уже работающему SaaS, используй saas_access.\nОпредели профиль сторон как b2b, consumer или unclear. Для b2b/consumer приведи точную цитату, подтверждающую профиль; если такой цитаты нет, верни unclear.\nВерни только JSON: {\"category\":\"...\",\"relationship_profile\":\"...\",\"profile_evidence\":\"... или null\",\"facts\":[{\"name\":\"...\",\"value\":\"...\",\"evidence\":\"...\"}]}.\nЕсли фактов нет, верни пустой список. Не включай поля, которых нет в этой схеме.",
+    "fallback": "disabled",
+    "prompt_version": "saas-intent-short-v1",
+    "requested_model_id": "yandexgpt-lite"
+  },
+  "owner_review_questions": [
+    "Подтвердить квалификацию доступа к SaaS и применимость отдельного лицензионного условия.",
+    "Подтвердить, что Исполнитель вправе предоставлять лицензию на программу и срок лицензии не превышает срок действия соответствующего исключительного права.",
+    "Подтвердить, соответствует ли выбранное демонстрационное распределение общей платы между доступом к Сервису и лицензией коммерческой модели сторон.",
+    "Проверить, соответствует ли описание программы, способа использования, срока и территории фактической модели доступа.",
+    "Проверить прекращение смешанной конструкции услуг и права использования, включая расчёт/возврат предоплаты.",
+    "Проверить границы обработки и размещения данных; загрузка персональных данных исключена до отдельного поручения.",
+    "Подтвердить B2B-ограничение, сроки поддержки, приостановление доступа, ответственность и все проектные значения.",
+    "Реквизиты сторон синтетические; определить необходимые реквизиты и способ заключения договора до реального применения."
+  ],
+  "provider_call": "successful; fallback disabled",
+  "reference_sources": [
+    {
+      "accessed_on": "2026-11-14",
+      "provisions": [
+        "статьи 165.1, 309, 310, 401, 421, 431, 432"
+      ],
+      "source_id": "civil_code_part_1",
+      "status": "source_locator_verified; owner_review_pending",
+      "title": "Гражданский кодекс РФ, часть первая, 30.11.1994 № 51-ФЗ",
+      "url": "https://minjust.gov.ru/ru/pages/grazhdanskij-kodeks/"
+    },
+    {
+      "accessed_on": "2026-11-14",
+      "provisions": [
+        "статьи 779–783, включая статью 782"
+      ],
+      "source_id": "civil_code_part_2",
+      "status": "source_locator_verified; owner_review_pending",
+      "title": "Гражданский кодекс РФ, часть вторая, 26.01.1996 № 14-ФЗ",
+      "url": "https://minjust.gov.ru/ru/pages/grazhdanskij-kodeks/"
+    },
+    {
+      "accessed_on": "2026-11-14",
+      "provisions": [
+        "статьи 1235, 1236, 1286, 1286.1"
+      ],
+      "source_id": "civil_code_part_4",
+      "status": "source_locator_verified; owner_review_pending",
+      "title": "Гражданский кодекс РФ, часть четвертая, 18.12.2006 № 230-ФЗ",
+      "url": "https://minjust.gov.ru/ru/pages/grazhdanskij-kodeks/"
+    },
+    {
+      "accessed_on": "2026-11-14",
+      "provisions": [
+        "статьи 6, 18.1, 19"
+      ],
+      "source_id": "personal_data_law",
+      "status": "source_locator_verified; owner_review_pending",
+      "title": "Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»",
+      "url": "https://publication.pravo.gov.ru/Document/View/0001200607290006"
+    }
+  ],
+  "request": "Нужен договор между двумя компаниями для доступа к уже работающему SaaS-сервису учёта заявок. Доступ для 10 сотрудников, плата 15 000 рублей в месяц.",
+  "status": "candidate; owner verification pending",
+  "task_controls": [
+    {
+      "agent_id": "saas.request.intent.v1",
+      "controller": "schema-and-source-quote-validator-v1",
+      "evidence": {
+        "all_quotes_found_in_request": true,
+        "b2b_profile_quote_found": true,
+        "fact_count": 2,
+        "request_hash": "69d534d79ed14c09b866a1e7ae7e2aff7c635b43ae9775ac2adb2c25424d7ae9",
+        "schema": "IntentOutput-v1"
+      },
+      "status": "PASS",
+      "task": "classify_saas_request_and_extract_explicit_facts"
+    },
+    {
+      "agent_id": "saas.composition.selector.v1",
+      "controller": "composition-allowlist-validator-v1",
+      "evidence": {
+        "candidate_status_preserved": "candidate",
+        "category": "saas_access",
+        "selected_composition_id": "ru.saas_access.b2b.standard",
+        "selection_source": "server_allowlist"
+      },
+      "status": "PASS",
+      "task": "select_one_eligible_composition_by_relationship_category"
+    }
+  ],
+  "value_provenance": {
+    "V1": {
+      "account.security": {
+        "user_seats": "demo_default"
+      },
+      "agreement.scope": {
+        "service_name": "demo_default",
+        "service_purpose": "demo_default",
+        "service_scope": "demo_default",
+        "service_url": "demo_default"
+      },
+      "agreement.term": {
+        "start_date": "demo_default",
+        "term_months": "demo_default"
+      },
+      "confidentiality": {},
+      "customer.data": {
+        "data_region": "demo_default"
+      },
+      "customer.obligations": {},
+      "dispute_resolution": {
+        "claim_response_days": "demo_default"
+      },
+      "final.provisions": {},
+      "force_majeure": {},
+      "intellectual_property": {},
+      "liability": {},
+      "parties.details_and_signatures": {
+        "customer_account": "demo_default",
+        "customer_address": "demo_default",
+        "customer_bank": "demo_default",
+        "customer_bik": "demo_default",
+        "customer_correspondent_account": "demo_default",
+        "customer_email": "demo_default",
+        "customer_inn": "demo_default",
+        "customer_kpp": "demo_default",
+        "customer_name": "demo_default",
+        "customer_ogrn": "demo_default",
+        "customer_signatory": "demo_default",
+        "provider_account": "demo_default",
+        "provider_address": "demo_default",
+        "provider_bank": "demo_default",
+        "provider_bik": "demo_default",
+        "provider_correspondent_account": "demo_default",
+        "provider_email": "demo_default",
+        "provider_inn": "demo_default",
+        "provider_kpp": "demo_default",
+        "provider_name": "demo_default",
+        "provider_ogrn": "demo_default",
+        "provider_signatory": "demo_default"
+      },
+      "parties.identity": {
+        "customer_name": "demo_default",
+        "customer_signatory_genitive": "demo_default",
+        "provider_name": "demo_default",
+        "provider_signatory_genitive": "demo_default"
+      },
+      "provider.obligations": {},
+      "service.fee": {
+        "license_fee": "demo_default",
+        "monthly_fee": "demo_default"
+      },
+      "service.payment": {
+        "payment_due_days": "demo_default"
+      },
+      "service.suspension": {
+        "cure_period_days": "demo_default"
+      },
+      "software.access_right": {
+        "service_name": "demo_default"
+      },
+      "support.level": {
+        "support_email": "demo_default",
+        "support_response_hours": "demo_default"
+      },
+      "termination": {
+        "notice_days": "demo_default"
+      },
+      "terms.definitions": {
+        "service_name": "demo_default",
+        "service_url": "demo_default"
+      }
+    },
+    "V1-P1": {
+      "customer.data": {
+        "data_region": "demo_default"
+      }
+    },
+    "V2": {
+      "account.security": {
+        "user_seats": "demo_default"
+      },
+      "agreement.scope": {
+        "service_name": "demo_default",
+        "service_purpose": "demo_default",
+        "service_scope": "demo_default",
+        "service_url": "demo_default"
+      },
+      "agreement.term": {
+        "start_date": "demo_default",
+        "term_months": "demo_default"
+      },
+      "confidentiality": {},
+      "customer.data": {
+        "data_region": "demo_default"
+      },
+      "customer.obligations": {},
+      "dispute_resolution": {
+        "claim_response_days": "demo_default"
+      },
+      "final.provisions": {},
+      "force_majeure": {},
+      "intellectual_property": {},
+      "liability": {},
+      "parties.details_and_signatures": {
+        "customer_account": "demo_default",
+        "customer_address": "demo_default",
+        "customer_bank": "demo_default",
+        "customer_bik": "demo_default",
+        "customer_correspondent_account": "demo_default",
+        "customer_email": "demo_default",
+        "customer_inn": "demo_default",
+        "customer_kpp": "demo_default",
+        "customer_name": "demo_default",
+        "customer_ogrn": "demo_default",
+        "customer_signatory": "demo_default",
+        "provider_account": "demo_default",
+        "provider_address": "demo_default",
+        "provider_bank": "demo_default",
+        "provider_bik": "demo_default",
+        "provider_correspondent_account": "demo_default",
+        "provider_email": "demo_default",
+        "provider_inn": "demo_default",
+        "provider_kpp": "demo_default",
+        "provider_name": "demo_default",
+        "provider_ogrn": "demo_default",
+        "provider_signatory": "demo_default"
+      },
+      "parties.identity": {
+        "customer_name": "demo_default",
+        "customer_signatory_genitive": "demo_default",
+        "provider_name": "demo_default",
+        "provider_signatory_genitive": "demo_default"
+      },
+      "provider.obligations": {},
+      "service.fee": {
+        "license_fee": "demo_default",
+        "monthly_fee": "demo_default"
+      },
+      "service.payment": {
+        "payment_due_days": "demo_default"
+      },
+      "service.suspension": {
+        "cure_period_days": "demo_default"
+      },
+      "software.access_right": {
+        "service_name": "demo_default"
+      },
+      "support.level": {
+        "support_email": "demo_default",
+        "support_response_hours": "demo_default"
+      },
+      "termination": {
+        "notice_days": "demo_default"
+      },
+      "terms.definitions": {
+        "service_name": "demo_default",
+        "service_url": "demo_default"
+      }
+    }
+  },
+  "versions": {
+    "targeted_patch": {
+      "assembly_check": {
+        "control": "programmatic-assembly-integrity-v2",
+        "document_hash": "bd8880789c7bff7f637705dbffb2b5fc6534a34472cc5718de661c884d6acfc6",
+        "findings": [],
+        "status": "PASS"
+      },
+      "content_hash": "bd8880789c7bff7f637705dbffb2b5fc6534a34472cc5718de661c884d6acfc6",
+      "parent_version_id": "V1",
+      "preservation_check": {
+        "after_document_hash": "bd8880789c7bff7f637705dbffb2b5fc6534a34472cc5718de661c884d6acfc6",
+        "before_document_hash": "1a1f8fd66e12ee1a34e81c5fa4dbb9b27ec3165e3c997d1c63215fe8a3718d80",
+        "changed_blocks": [
+          "customer.data"
+        ],
+        "status": "PASS",
+        "target_block_id": "customer.data",
+        "unchanged_block_hashes_match": {
+          "account.security": true,
+          "agreement.scope": true,
+          "agreement.term": true,
+          "confidentiality": true,
+          "customer.obligations": true,
+          "dispute_resolution": true,
+          "final.provisions": true,
+          "force_majeure": true,
+          "intellectual_property": true,
+          "liability": true,
+          "parties.details_and_signatures": true,
+          "parties.identity": true,
+          "provider.obligations": true,
+          "service.fee": true,
+          "service.payment": true,
+          "service.suspension": true,
+          "software.access_right": true,
+          "support.level": true,
+          "termination": true,
+          "terms.definitions": true
+        }
+      },
+      "version_id": "V1-P1"
+    },
+    "v1": {
+      "assembly_check": {
+        "control": "programmatic-assembly-integrity-v2",
+        "document_hash": "1a1f8fd66e12ee1a34e81c5fa4dbb9b27ec3165e3c997d1c63215fe8a3718d80",
+        "findings": [],
+        "status": "PASS"
+      },
+      "content_hash": "1a1f8fd66e12ee1a34e81c5fa4dbb9b27ec3165e3c997d1c63215fe8a3718d80",
+      "parent_version_id": null,
+      "version_id": "V1"
+    },
+    "v2": {
+      "assembly_check": {
+        "control": "programmatic-assembly-integrity-v2",
+        "document_hash": "046a3a209fb311ad1db1e7c28b8d7af630f4d1e8ef1ed67fae67e32981500011",
+        "findings": [],
+        "status": "PASS"
+      },
+      "content_hash": "046a3a209fb311ad1db1e7c28b8d7af630f4d1e8ef1ed67fae67e32981500011",
+      "parent_version_id": null,
+      "version_id": "V2"
+    }
+  }
+}

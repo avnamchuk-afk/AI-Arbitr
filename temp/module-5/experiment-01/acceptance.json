@@ -1,0 +1,66 @@
+{
+  "at": "2026-11-04T09:18:46.519Z",
+  "status": "TECHNICAL_STAND_READY_NOT_LEGAL_ACCEPTANCE",
+  "checks": [
+    {
+      "check": "unauthenticated API denied",
+      "status": "PASS"
+    },
+    {
+      "check": "simple real generation; all 14 sections; exact input; refresh; docassemble rounds",
+      "status": "PASS",
+      "iterations": 3,
+      "llm_calls": 5
+    },
+    {
+      "check": "prof real generation; all 14 sections; exact input; refresh; docassemble rounds",
+      "status": "PASS",
+      "iterations": 6,
+      "llm_calls": 8
+    },
+    {
+      "check": "question does not mutate contract",
+      "status": "PASS"
+    },
+    {
+      "check": "targeted warranty edit; exact unchanged sections; source id; two revisions; refresh",
+      "status": "PASS",
+      "changed": [
+        "support"
+      ]
+    },
+    {
+      "check": "independent browser cannot read another interview",
+      "status": "PASS"
+    },
+    {
+      "check": "no browser JS errors",
+      "status": "PASS"
+    }
+  ],
+  "generation": [
+    {
+      "mode": "simple",
+      "rounds": 3,
+      "captured_generation_calls": 5,
+      "prior_failed_attempts": 0,
+      "seconds_captured": 32.826
+    },
+    {
+      "mode": "prof",
+      "rounds": 6,
+      "captured_generation_calls": 8,
+      "prior_failed_attempts": 1,
+      "seconds_captured": 50.252
+    }
+  ],
+  "continuation": "prof final model step retried after incomplete response; then follow-up checks performed after a stand-container restart; not a single clean first attempt",
+  "unit_tests": {
+    "engine_and_review": "7/7 PASS",
+    "pip_check": "PASS"
+  },
+  "physical_phone": "NOT RUN",
+  "independent_legal_acceptance": "NOT IMPLEMENTED",
+  "input_protocol_match": true,
+  "input_sha256": "8e4f8ae5862cc2fca70d6de96553b15bc347a86ab9ae38b7682cd6f813e4beb2"
+}
